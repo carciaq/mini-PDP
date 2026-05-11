@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: candara, sans-serif;
+  background-color: #18181b;
+  color : #ececed;
+
+}
+
+/* HOME*/
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #18181b;
+  color: #ececed;
+  border-bottom: 1px solid rgba(139, 139, 147, 0.1); 
+}
+
+.main-nav {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #ececed;
+  font-weight: bold;
+  background-color: #18181b;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+  border: none;
+}
+
+.nav-link:hover {
+  background-color: #f59e0b;
+  color : #18181a;
+}
+
+.home-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px);
+}
+
+.home-card {
+  background: rgba(39, 39, 42);
+  padding: 36px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+.home-card .eyebrow {
+  color: #f59e0b;
+  font-weight: 700;
+  margin-bottom: 12px;
+  border: 1px solid rgba(245, 158, 11, 0.5);
+  border-radius: 12px;
+  padding: 3px 3px;
+}
+
+.home-card h1 {
+  margin: 6px 0 12px 0;
+  font-size: 2rem;
+}
+
+.home-card p {
+  color: #d1d5db;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.home-bttn {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #ececed;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.04);
+  
+}
+
+.btn.primary {
+  background: #f59e0b;
+  color: #18181b;
+  font-weight: 700;
+  border: none;
+}
+
+.btn:hover {opacity: 0.95; }
+
+
+/* RETIROS */
+.retiros-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.retiros-card{
+  background-color: rgba(39, 39, 42);
+  padding: 30px;
+  max-width: 700px;
+  width: 100%;
+  border-radius: 15px;
+
+}
+
+.retiros-card h3 {
+  color: #f59e0b;
+  padding: 20px 0 15px;
+}
+
+.retiros-card h2{
+  padding: 2px 0 0;
+}
+
+.corresponsal-fields{
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+select, input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.04);
+  background-color: rgba(255,255,255,0.08);
+  color: #ececed;
+
+  width: 50%;
+}
+
+select option {
+  background-color: #18181b;
+  color: #ececed;
+  border-radius: 10px;
+
+}
+
+hr{
+  border: none;
+  border-top: 1px solid rgba(139, 139, 147, 0.2);
+  margin: 20px 0;
+}
+
+.client-inputs{
+  display: flex;
+  gap: 15px;
+  padding-bottom: 15px;
+}
+
+.retiro-btn{
+  width: 100%;
+  background-color: #f59e0b;
+  color: #18181b;
+  font-weight: 700;
+  border: none;
+  padding: 13px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 10px;
+}
